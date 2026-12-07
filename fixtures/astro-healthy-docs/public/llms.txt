@@ -1,0 +1,7 @@
+# Docs Example
+
+> Fast static guides for developers shipping content collections on Astro.
+
+## Guides
+- [Static Content SEO Checklist](https://docs.example.com/blog/static-content-seo-checklist)
+- [Structured Data for Developer Docs](https://docs.example.com/blog/structured-data-for-dev-docs)

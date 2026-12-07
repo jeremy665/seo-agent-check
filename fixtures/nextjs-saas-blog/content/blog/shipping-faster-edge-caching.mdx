@@ -1,0 +1,22 @@
+---
+title: "Shipping Faster With Edge Caching"
+date: "2026-09-12"
+slug: "shipping-faster-edge-caching"
+---
+
+# Shipping Faster With Edge Caching
+
+We shipped edge caching for all customer dashboards this week. Latency dropped by 64% across Europe and Asia.
+
+Read our [old pricing guide](/blog/old-pricing-guide) or check out our [Postgres indexing deep dive](/blog/postgres-indexing-guide) for more details.
+
+## What Changed
+
+We moved read-heavy queries behind stale-while-revalidate headers and added automatic cache invalidation on writes.
+
+```bash
+# This comment inside a code fence is not an H1
+curl -I https://example.com/api/status
+```
+
+Check [pricing](/pricing) to see included bandwidth limits.

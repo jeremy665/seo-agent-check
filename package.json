@@ -1,0 +1,53 @@
+{
+  "name": "seo-agent-check",
+  "version": "0.1.0",
+  "description": "Zero-signup SEO and AI-search readiness audit CLI for live sites and local Next.js, Astro, Hugo, Jekyll, Docusaurus, and Markdown repos.",
+  "type": "module",
+  "bin": {
+    "seo-agent-check": "./bin/seo-agent-check.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "pack:check": "npm pack --dry-run"
+  },
+  "keywords": [
+    "seo",
+    "ai-search",
+    "aeo",
+    "geo",
+    "llms-txt",
+    "robots-txt",
+    "sitemap",
+    "cli",
+    "nextjs",
+    "astro",
+    "hugo",
+    "jekyll",
+    "docusaurus",
+    "markdown",
+    "audit"
+  ],
+  "author": "Jeremy Reid <jeremy@theseoagent.ai>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeremy665/seo-agent-check.git"
+  },
+  "homepage": "https://github.com/jeremy665/seo-agent-check#readme",
+  "bugs": {
+    "url": "https://github.com/jeremy665/seo-agent-check/issues"
+  },
+  "dependencies": {}
+}
